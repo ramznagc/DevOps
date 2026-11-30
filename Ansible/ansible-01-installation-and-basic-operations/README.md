@@ -35,7 +35,7 @@ ansible-01-installation-and-basic-operations/
 ├── README.md
 ├── ansible.cfg
 ├── inventory.ini
-└── terraform/
+└── terraform-files/
     ├── main.tf
     ├── variables.tf
     └── outputs.tf
@@ -45,7 +45,7 @@ ansible-01-installation-and-basic-operations/
 
 Prerequisites: AWS account credentials configured through an AWS profile or environment, Terraform, an EC2 key pair, and permission to create EC2 instances and security groups.
 
-From the `terraform/` directory:
+From the `terraform-files/` directory:
 
 ```bash
 terraform init
@@ -226,7 +226,7 @@ Remove Nginx if installed:
 ansible all -b -m ansible.builtin.package -a "name=nginx state=absent"
 ```
 
-Then destroy the Terraform lab resources from the `terraform/` directory. Verify in the AWS console that the EC2 instances and security group have been removed.
+Then destroy the Terraform lab resources from the `terraform-files/` directory. Verify in the AWS console that the EC2 instances and security group have been removed.
 
 ## Important notes
 

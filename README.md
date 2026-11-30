@@ -19,6 +19,20 @@ Topics covered:
 - Modules and resource import
 - Publishing Terraform modules and using workspaces
 
+### Ansible
+
+Automate Linux administration with Ansible. The first hands-on introduces the control-node and managed-node model, SSH inventory, configuration, and ad-hoc operations across Amazon Linux 2023 and Ubuntu.
+
+📂 **[Explore Ansible lessons](./Ansible/README.md)**
+
+Topics covered:
+- Ansible installation and configuration on an Amazon Linux control node
+- INI inventory, host aliases, groups, and connection variables
+- SSH connectivity and Ansible ping module
+- Ad-hoc commands, copy, shell, service, and package modules
+- Idempotency and cross-distribution package management
+- Terraform configuration for a four-instance EC2 practice environment
+
 ### Docker
 
 Containerization fundamentals, Docker image operations, and multi-container application setup with Docker Compose.
@@ -115,6 +129,7 @@ Version control fundamentals, repository organization, and tracking project chan
 ## 🛠️ Technologies
 
 - Terraform
+- Ansible
 - Docker and Docker Compose
 - Kubernetes, kubeadm, containerd, and Flannel
 - AWS, Amazon EC2, Amazon EKS, IAM, Amazon EBS, and Amazon ECR

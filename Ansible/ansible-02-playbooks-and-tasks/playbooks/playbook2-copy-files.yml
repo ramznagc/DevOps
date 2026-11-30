@@ -1,0 +1,38 @@
+---
+- name: Copy a source file to Amazon Linux webservers
+  hosts: webservers
+  tasks:
+    - name: Copy testfile1 to each webserver
+      ansible.builtin.copy:
+        src: testfile1
+        dest: /home/ec2-user/testfile1
+        owner: ec2-user
+        group: ec2-user
+        mode: "0644"
+
+- name: Copy a source file to Ubuntu servers
+  hosts: ubuntuservers
+  tasks:
+    - name: Copy testfile1 to each Ubuntu server
+      ansible.builtin.copy:
+        src: testfile1
+        dest: /home/ubuntu/testfile1
+        owner: ubuntu
+        group: ubuntu
+        mode: "0644"
+
+- name: Demonstrate inline content and shell
+  hosts: node1
+  tasks:
+    - name: Create a file from inline content
+      ansible.builtin.copy:
+        content: "This is the content of file2\n"
+        dest: /home/ec2-user/testfile2
+        owner: ec2-user
+        group: ec2-user
+        mode: "0644"
+
+    - name: Create a file using a shell redirection
+      ansible.builtin.shell: "echo 'Hello World' > /home/ec2-user/testfile3"
+      args:
+        creates: /home/ec2-user/testfile3

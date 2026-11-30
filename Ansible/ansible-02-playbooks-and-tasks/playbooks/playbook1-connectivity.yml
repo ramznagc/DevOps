@@ -1,0 +1,7 @@
+---
+- name: Verify connectivity to all managed hosts
+  hosts: all
+  gather_facts: false
+  tasks:
+    - name: Confirm Ansible can connect over SSH
+      ansible.builtin.ping:

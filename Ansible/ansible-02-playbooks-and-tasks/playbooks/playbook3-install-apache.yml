@@ -1,0 +1,32 @@
+---
+- name: Install and start Apache on Amazon Linux
+  hosts: webservers
+  become: true
+  tasks:
+    - name: Install Apache HTTP Server
+      ansible.builtin.dnf:
+        name: httpd
+        state: present
+
+    - name: Start and enable Apache
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true
+
+- name: Install and start Apache on Ubuntu
+  hosts: ubuntuservers
+  become: true
+  tasks:
+    - name: Refresh apt package metadata and install Apache
+      ansible.builtin.apt:
+        name: apache2
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Start and enable Apache
+      ansible.builtin.service:
+        name: apache2
+        state: started
+        enabled: true

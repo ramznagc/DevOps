@@ -1,0 +1,20 @@
+---
+- name: Remove Apache from Amazon Linux webservers
+  hosts: webservers
+  become: true
+  tasks:
+    - name: Ensure httpd is absent
+      ansible.builtin.dnf:
+        name: httpd
+        state: absent
+
+- name: Remove Apache from Ubuntu servers
+  hosts: ubuntuservers
+  become: true
+  tasks:
+    - name: Ensure apache2 is absent
+      ansible.builtin.apt:
+        name: apache2
+        state: absent
+        purge: true
+        autoremove: true

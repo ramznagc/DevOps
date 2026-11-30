@@ -1,0 +1,49 @@
+---
+- name: Install Apache and configure the welcome page on Ubuntu
+  hosts: ubuntuservers
+  become: true
+  tasks:
+    - name: Install Apache
+      ansible.builtin.apt:
+        name: apache2
+        state: present
+        update_cache: true
+        cache_valid_time: 3600
+
+    - name: Publish the demo index page
+      ansible.builtin.copy:
+        content: "<h1>Hello Ansible learners</h1>\n"
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: "0644"
+      notify: Restart Apache
+
+    - name: Ensure Apache is enabled and running
+      ansible.builtin.service:
+        name: apache2
+        state: started
+        enabled: true
+
+  handlers:
+    - name: Restart Apache
+      ansible.builtin.service:
+        name: apache2
+        state: restarted
+
+- name: Install Apache and wget on Amazon Linux webservers
+  hosts: webservers
+  become: true
+  tasks:
+    - name: Install httpd and wget
+      ansible.builtin.dnf:
+        name:
+          - httpd
+          - wget
+        state: present
+
+    - name: Ensure Apache is enabled and running
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true

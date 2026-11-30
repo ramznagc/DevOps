@@ -1,0 +1,22 @@
+---
+- name: Remove Apache and wget from Amazon Linux
+  hosts: webservers
+  become: true
+  tasks:
+    - name: Ensure httpd and wget are absent
+      ansible.builtin.dnf:
+        name:
+          - httpd
+          - wget
+        state: absent
+
+- name: Remove Apache from Ubuntu
+  hosts: ubuntuservers
+  become: true
+  tasks:
+    - name: Ensure apache2 is absent
+      ansible.builtin.apt:
+        name: apache2
+        state: absent
+        purge: true
+        autoremove: true

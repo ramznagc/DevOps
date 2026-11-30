@@ -21,7 +21,7 @@ Topics covered:
 
 ### Ansible
 
-Automate Linux administration with Ansible. The first hands-on introduces the control-node and managed-node model, SSH inventory, configuration, and ad-hoc operations across Amazon Linux 2023 and Ubuntu.
+Automate Linux administration with Ansible through a progressive hands-on learning path. Start with installation, SSH inventory, and ad-hoc commands, then move to reusable playbooks, tasks, loops, and OS-based conditionals across Amazon Linux 2023 and Ubuntu.
 
 📂 **[Explore Ansible lessons](./Ansible/README.md)**
 
@@ -31,7 +31,10 @@ Topics covered:
 - SSH connectivity and Ansible ping module
 - Ad-hoc commands, copy, shell, service, and package modules
 - Idempotency and cross-distribution package management
-- Terraform configuration for a four-instance EC2 practice environment
+- Terraform configuration for four-instance EC2 practice environments
+- Playbooks, tasks, YAML structure, and execution recap
+- File distribution, Apache and wget package/service management
+- Loops, gathered facts, OS-family conditionals, and user management
 
 ### Docker
 

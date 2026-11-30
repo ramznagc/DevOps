@@ -50,6 +50,28 @@ ansible-02-playbooks-and-tasks/
 ## Prerequisites and setup
 
 1. Complete Ansible 01, or provision the four EC2 instances using the Terraform files in this lesson.
+
+To provision the lab with Terraform, first copy the example variables file and edit it:
+
+```bash
+cd terraform-files
+cp terraform.tfvars.example terraform.tfvars
+# Edit terraform.tfvars: set your existing EC2 key pair and trusted public IP/CIDR.
+terraform init
+terraform fmt -check
+terraform validate
+terraform plan
+terraform apply
+```
+
+After applying, use the Terraform outputs to populate `inventory.ini`. Use the instances' private IP addresses for managed hosts when they share a VPC. Copy your SSH private key to the control node using a secure method; Terraform intentionally does not transfer private keys or install software through provisioners.
+
+When the lab is finished, destroy the resources:
+
+```bash
+terraform destroy
+```
+
 2. Install Ansible on the Amazon Linux 2023 control node:
 
 ```bash

@@ -12,6 +12,10 @@ Install Ansible on an Amazon Linux 2023 control node, configure an SSH inventory
 
 Move from ad-hoc commands to reusable YAML playbooks. Practice connectivity checks, file distribution, Apache and wget package/service management, loops, OS facts, and conditional user creation across Amazon Linux 2023 and Ubuntu 24.04.
 
+### [Ansible 03 — Facts, Variables, Vault and Dynamic Inventory](./ansible-03-facts-vars-vault-dynamic-inventory/README.md)
+
+Gather host facts, work with play-level variables, protect sensitive values using Ansible Vault, and discover EC2 instances with the AWS dynamic inventory plugin. The lesson includes sanitized inventory examples, playbooks, an optional Systems Manager Parameter Store password lookup, and a Terraform EC2 lab.
+
 ## Shared conventions
 
 - Each lesson is self-contained and includes its own README, Ansible configuration, and inventory template.

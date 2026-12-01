@@ -1,0 +1,12 @@
+- name: Create a user from Vault variables
+  hosts: all
+  become: true
+  vars_files:
+    - secret-2.yml
+  tasks:
+    - name: Create user with a SHA-512 password hash
+      ansible.builtin.user:
+        name: "{{ username }}"
+        password: "{{ password | password_hash('sha512') }}"
+        state: present
+      no_log: true

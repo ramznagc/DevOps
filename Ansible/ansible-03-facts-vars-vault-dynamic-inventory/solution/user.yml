@@ -1,0 +1,10 @@
+- name: Create a user using a variable
+  hosts: all
+  become: true
+  vars:
+    user: lisa
+  tasks:
+    - name: Create user {{ user }}
+      ansible.builtin.user:
+        name: "{{ user }}"
+        state: present

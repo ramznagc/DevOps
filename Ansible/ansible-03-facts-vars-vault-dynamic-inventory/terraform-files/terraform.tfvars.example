@@ -1,0 +1,6 @@
+region           = "us-east-1"
+key_pair_name    = "replace-with-existing-key-pair"
+instance_type    = "t2.medium"
+instance_names   = ["control-node", "node-1", "node-2"]
+ssh_allowed_cidr = "203.0.113.10/32"
+http_allowed_cidrs = []

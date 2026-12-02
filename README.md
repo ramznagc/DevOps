@@ -36,6 +36,7 @@ Topics covered:
 - File distribution, Apache and wget package/service management
 - Loops, gathered facts, OS-family conditionals, and user management
 - Ansible variables, fact gathering, and debug output
+- Jinja2 templates, reusable task directories, host/group variables, and execution strategies
 - Ansible Vault, password hashing, and secret handling
 - AWS EC2 dynamic inventory with the amazon.aws collection
 - AWS Systems Manager Parameter Store as an optional Vault password source

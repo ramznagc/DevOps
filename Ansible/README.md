@@ -16,6 +16,10 @@ Move from ad-hoc commands to reusable YAML playbooks. Practice connectivity chec
 
 Gather host facts, work with play-level variables, protect sensitive values using Ansible Vault, and discover EC2 instances with the AWS dynamic inventory plugin. The lesson includes sanitized inventory examples, playbooks, an optional Systems Manager Parameter Store password lookup, and a Terraform EC2 lab.
 
+### [Ansible 04 — Directory Layout, Templates, Error Handling and Strategies](./ansible-04-directory-layout-error-handling-strategies/README.md)
+
+Provision an Ubuntu controller/database/web lab, deploy a Flask Phonebook app with MySQL, organize Ansible variables and task files, render Jinja2 templates, and practice error handling and execution strategies.
+
 ## Shared conventions
 
 - Each lesson is self-contained and includes its own README, Ansible configuration, and inventory template.

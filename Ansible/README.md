@@ -20,6 +20,10 @@ Gather host facts, work with play-level variables, protect sensitive values usin
 
 Provision an Ubuntu controller/database/web lab, deploy a Flask Phonebook app with MySQL, organize Ansible variables and task files, render Jinja2 templates, and practice error handling and execution strategies.
 
+### [Ansible 05 — Using Ansible Roles](./ansible-05-using-roles/README.md)
+
+Create and apply a local Apache role, search and install community roles from Ansible Galaxy, compare roles with collections, and manage pinned role dependencies with a requirements file.
+
 ## Shared conventions
 
 - Each lesson is self-contained and includes its own README, Ansible configuration, and inventory template.
